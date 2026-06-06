@@ -2,7 +2,14 @@
   "permissions": {
     "allow": [
       "Bash(python -c \"import PyPDF2; print\\('PyPDF2 ok'\\)\")",
-      "Bash(python *)"
+      "Bash(python *)",
+      "WebSearch",
+      "WebFetch(domain:www.themarginalian.org)",
+      "WebFetch(domain:www.supersummary.com)",
+      "WebFetch(domain:www.getstoryshots.com)",
+      "WebFetch(domain:5minutebooksummary.com)",
+      "Bash(cp \"C:/Users/Administrator/Desktop/微信公众号文章/主动基金跑输指数基金/\"*.pdf \"C:/Users/Administrator/Desktop/微信公众号文章/投资与金融/\")",
+      "Bash(cp \"C:/Users/Administrator/Desktop/微信公众号文章/股票财富集中度研究/\"*.pdf \"C:/Users/Administrator/Desktop/微信公众号文章/投资与金融/\")"
     ]
   }
 }
